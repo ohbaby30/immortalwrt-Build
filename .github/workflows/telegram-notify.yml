@@ -1,0 +1,31 @@
+name: Telegram Notification
+
+on:
+  workflow_run:
+    workflows: ["Build ImmortalWrt R4S", "Build ImmortalWrt x86_64"]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram message
+        shell: bash
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MESSAGE: |
+            🚀 GitHub Actions 运行结束
+            仓库：${{ github.repository }}
+            工作流：${{ github.event.workflow_run.name }}
+            结果：${{ github.event.workflow_run.conclusion }}
+            触发者：${{ github.event.workflow_run.actor.login }}
+            运行详情：${{ github.event.workflow_run.html_url }}
+        run: |
+          curl --fail --silent --show-error --max-time 20 \
+            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=$MESSAGE" \
+            --output /dev/null \
+            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage"
