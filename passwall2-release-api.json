@@ -1,26 +1,26 @@
 {
-  "tag_name": "20261229.52424719067.1-1",
-  "display_version": "26.12.29-1 · 上游 26.12.1-1",
-  "html_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/tag/passwall2-20261229.52424719067.1-1",
+  "tag_name": "20270101.53096924646.1-1",
+  "display_version": "27.1.1-1 · 上游 27.1.1-1",
+  "html_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/tag/passwall2-20270101.53096924646.1-1",
   "assets": [
     {
-      "name": "luci-app-passwall2-20261229.52424719067.1-r1.apk",
-      "size": 396308,
-      "digest": "sha256:164ffee1afbd55375b01222c4fff3737c1323a826785ffb5bbdae915ca494bc0",
-      "browser_download_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/download/passwall2-20261229.52424719067.1-1/luci-app-passwall2-20261229.52424719067.1-r1.apk"
+      "name": "luci-app-passwall2-20270101.53096924646.1-r1.apk",
+      "size": 398451,
+      "digest": "sha256:901a69ecae674a2eabfb63a4d85ba485102e3fd7093c36668fcfdfbca4c02008",
+      "browser_download_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/download/passwall2-20270101.53096924646.1-1/luci-app-passwall2-20270101.53096924646.1-r1.apk"
     },
     {
-      "name": "luci-i18n-passwall2-zh-cn-20261229.52424719067.1.apk",
-      "size": 21925,
-      "digest": "sha256:0e41197b8e7b10fa53544f42525372d55d5e95e3d16dd3736254ab2094fb8c54",
-      "browser_download_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/download/passwall2-20261229.52424719067.1-1/luci-i18n-passwall2-zh-cn-20261229.52424719067.1.apk"
+      "name": "luci-i18n-passwall2-zh-cn-20270101.53096924646.1.apk",
+      "size": 22076,
+      "digest": "sha256:4a79f95a3614db945ff5e2722a2b21672f2a42a760edca61b665b1a5c999ffa3",
+      "browser_download_url": "https://github.com/ohbaby30/immortalwrt-Build/releases/download/passwall2-20270101.53096924646.1-1/luci-i18n-passwall2-zh-cn-20270101.53096924646.1.apk"
     }
   ],
   "build": {
     "repository": "ohbaby30/immortalwrt-Build",
-    "run_id": 52424719067,
+    "run_id": 53096924646,
     "run_attempt": 1,
-    "upstream_commit": "7d543f5622596d27cd17c6ce86b5d3692fbf61a6",
-    "upstream_version": "26.12.1-1"
+    "upstream_commit": "031f84f6d04a628ddfbd3526fe9c59ac6f9b08b7",
+    "upstream_version": "27.1.1-1"
   }
 }
